@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://highpublic.github.io/youandme/sitemap.xml
+Sitemap: https://highpublic.github.io/sitemap.xml
